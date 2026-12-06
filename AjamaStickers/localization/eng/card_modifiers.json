@@ -173,5 +173,8 @@
   "AJAMASTICKERS-NYAMU.afterCard": "#[gold]Enchant[/gold][aqua] a random card in your [/aqua][gold]Hand[/gold][aqua] with [/aqua][gold]Masterful[/gold][aqua] !Enchant!.[/aqua]",
   "AJAMASTICKERS-GEM.title": "Gem",
   "AJAMASTICKERS-GEM.description": "#After this card is played, a random card in your [gold]Draw Pile[/gold] without [gold]Replay[/gold] gains [gold]Replay[/gold] [blue]!Replay![/blue].",
-  "AJAMASTICKERS-GEM.afterCard": "#[aqua]A random card in your [/aqua][gold]Draw Pile[/gold][aqua] without [/aqua][gold]Replay[/gold][aqua] gains [/aqua][gold]Replay[/gold][aqua] !Replay!.[/aqua]"
+  "AJAMASTICKERS-GEM.afterCard": "#[aqua]A random card in your [/aqua][gold]Draw Pile[/gold][aqua] without [/aqua][gold]Replay[/gold][aqua] gains [/aqua][gold]Replay[/gold][aqua] !Replay!.[/aqua]",
+  "AJAMASTICKERS-NOTE.title": "Note",
+  "AJAMASTICKERS-NOTE.description": "This card counts as a {Melody:cond:==1?\"Wah\"|==2?\"Cho\"|==3?\"Ki\"|[red]Uh something broke...[/red]}.",
+  "AJAMASTICKERS-NOTE.beforeCard": "{Melody:cond:==1?[aqua]Wah![/aqua]|==2?[aqua]Cho![/aqua]|==3?[aqua]Ki![/aqua]|[aqua]Uh...[/aqua]}"
 }

@@ -26,12 +26,15 @@ public abstract class BaseSticker : CardModifier, ICustomModel
     public virtual bool CanSpawn(Player player) => true;
     public virtual void WhenStickerApplied() { }
     public virtual void AddExtraArgsToLoc(LocString loc) { }
+    public virtual string? IconNameReplacement => null;
 
     public Texture2D BigIcon
     {
         get
         {
-            string path = $"res://AjamaStickers/images/stickers/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png";
+            string name = IconNameReplacement ?? Id.Entry.RemovePrefix().ToLowerInvariant();
+            
+            string path = $"res://AjamaStickers/images/stickers/{name}.png";
             const string placeholderPath = "res://AjamaStickers/images/stickers/base_sticker.png";
             
             return ResourceLoader.Exists(path) ?
@@ -44,7 +47,9 @@ public abstract class BaseSticker : CardModifier, ICustomModel
     {
         get
         {
-            string path = $"res://AjamaStickers/images/stickers/{Id.Entry.RemovePrefix().ToLowerInvariant()}_small.png";
+            string name = IconNameReplacement ?? Id.Entry.RemovePrefix().ToLowerInvariant();
+            
+            string path = $"res://AjamaStickers/images/stickers/{name}_small.png";
             const string placeholderPath = "res://AjamaStickers/images/stickers/base_sticker_small.png";
             
             return ResourceLoader.Exists(path) ?
