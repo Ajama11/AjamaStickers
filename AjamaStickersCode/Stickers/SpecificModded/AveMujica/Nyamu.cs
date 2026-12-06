@@ -38,7 +38,7 @@ public class Nyamu() : BaseSticker
     {
         if (cardPlay.Card != Owner) return Task.CompletedTask;
 
-        CardModel? card = Rng.CombatCardSelection.NextItem(Player.PlayerCombatState!.Hand.Cards);
+        CardModel? card = Rng.CombatCardSelection.NextItem(Player.PlayerCombatState!.Hand.Cards.Where(card => card.Type == CardType.Attack || card.GainsBlock));
         if (card == null) return Task.CompletedTask;
 
         AveMujicaMod.TryEnchantCardWithMasterful(card, DynamicVars[Enchant].IntValue);
