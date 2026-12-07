@@ -31,7 +31,7 @@
   "AJAMASTICKERS-CHEMICAL.description": "#This card's X is increased by [blue]!Increase![/blue].",
   "AJAMASTICKERS-CHEMICAL.beforeCard": "#[aqua]X is increased by !Increase!.[/aqua]",
   "AJAMASTICKERS-SAPPING.title": "Sapping",
-  "AJAMASTICKERS-SAPPING.description": "#The first time this card is played, ALL enemies lose !StrengthPower! Strength.",
+  "AJAMASTICKERS-SAPPING.description": "#The first time this card is played, ALL enemies lose [blue]!StrengthPower![/blue] [gold]Strength[/gold].",
   "AJAMASTICKERS-SAPPING.afterCard": "#{Active:\n[aqua]The first time this card is played, ALL enemies lose !StrengthPower! [/aqua][gold]Strength[/gold][aqua].[/aqua]|}",
   "AJAMASTICKERS-OMAMORI.title": "Omamori",
   "AJAMASTICKERS-OMAMORI.description": "This card becomes playable for {Energy:energyIcons()} and gains [gold]Exhaust[/gold].",
@@ -176,5 +176,17 @@
   "AJAMASTICKERS-GEM.afterCard": "#[aqua]A random card in your [/aqua][gold]Draw Pile[/gold][aqua] without [/aqua][gold]Replay[/gold][aqua] gains [/aqua][gold]Replay[/gold][aqua] !Replay!.[/aqua]",
   "AJAMASTICKERS-NOTE.title": "Note",
   "AJAMASTICKERS-NOTE.description": "This card counts as a {Melody:cond:==1?\"Wah\"|==2?\"Cho\"|==3?\"Ki\"|[red]Uh something broke...[/red]}.",
-  "AJAMASTICKERS-NOTE.beforeCard": "{Melody:cond:==1?[aqua]Wah![/aqua]|==2?[aqua]Cho![/aqua]|==3?[aqua]Ki![/aqua]|[aqua]Uh...[/aqua]}"
+  "AJAMASTICKERS-NOTE.beforeCard": "{Melody:cond:==1?[aqua]Wah![/aqua]|==2?[aqua]Cho![/aqua]|==3?[aqua]Ki![/aqua]|[aqua]Uh...[/aqua]}",
+  "AJAMASTICKERS-SMILE.title": "Smile",
+  "AJAMASTICKERS-SMILE.description": "#After this card is played, increase your [gold]Hand[/gold] size by [blue]!SmileStickerPower![/blue] and add [blue]!C![/blue] [gold]Sadness[/gold] into your [gold]Hand[/gold].",
+  "AJAMASTICKERS-SMILE.afterCard": "#[aqua]Increase your [/aqua][gold]Hand[/gold][aqua] size by !SmileStickerPower! and add !C! [/aqua][gold]Sadness[/gold][aqua] into your [/aqua][gold]Hand[/gold][aqua].[/aqua]",
+  "AJAMASTICKERS-ARROW.title": "Arrow",
+  "AJAMASTICKERS-ARROW.description": "#The first time this card is played, gain [blue]!Repeat![/blue] additional [gold]Arrow(s)[/gold].",
+  "AJAMASTICKERS-ARROW.afterCard": "#{Active:\n[aqua]The first time this card is played, gain !Repeat! additional [/aqua][gold]Arrow(s)[/gold][aqua].[/aqua]|}",
+  "AJAMASTICKERS-BULLSEYE.title": "Bullseye",
+  "AJAMASTICKERS-BULLSEYE.description": "#After this card is played, gain [blue]!AimPower![/blue] [gold]Aim[/gold].",
+  "AJAMASTICKERS-BULLSEYE.afterCard": "#[aqua]Gain !AimPower! [/aqua][gold]Aim[/gold][aqua].[/aqua]",
+  "AJAMASTICKERS-YOGA.title": "Yoga",
+  "AJAMASTICKERS-YOGA.description": "#After this card is played, gain [blue]!StretchPower![/blue] [gold]Stretch[/gold].",
+  "AJAMASTICKERS-YOGA.afterCard": "#[aqua]Gain !StretchPower! [/aqua][gold]Stretch[/gold][aqua].[/aqua]"
 }
