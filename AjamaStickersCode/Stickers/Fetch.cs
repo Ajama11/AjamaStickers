@@ -11,6 +11,9 @@ namespace AjamaStickers.AjamaStickersCode.Stickers;
 
 public class Fetch() : BaseSticker
 {
+    public override bool ExtraConditionalToApply(CardModel card) =>
+        IsNotSelfDupingCard(card);
+    
     protected override IEnumerable<DynamicVar> StickerCanonicalVars =>
     [
         new CardsVar(1)
