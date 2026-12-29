@@ -21,6 +21,7 @@ public static class SpireverseMod
     public const string Captain = "INTOTHESPIREVERSE-SHADOW_REGENT";
     
     private const string Keywords = "IntoTheSpireverse.IntoTheSpireverseCode.Keywords.IntoTheSpireverseKeywords";
+    private const string MuddleCmd = "IntoTheSpireverse.IntoTheSpireverseCode.Commands.MuddleCmd";
     
     public static CardKeyword Muddle { get; } =
         Interop.GetKeyword(Assembly, Keywords, "Muddle");
@@ -32,7 +33,7 @@ public static class SpireverseMod
         int count = 1)
     {
         var method = Interop.GetMethod(Assembly,
-            Keywords, // Eventually MuddleCmd
+            MuddleCmd,
             "ApplyMuddleFromHandSelection");
         if (method == null) return [];
 
