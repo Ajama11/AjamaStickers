@@ -92,7 +92,13 @@ public abstract class BaseSticker : CardModifier, ICustomModel
     public LocString SelectionScreenPrompt => GetLoc("selectionScreenPrompt");
 
     public static bool IsNotSelfDupingCard(CardModel card) =>
-        card is not (Anger or Undeath or AdaptiveStrike);
+        card is not (Anger or Undeath or AdaptiveStrike or Outrage or Growth) &&
+        card.Id.Entry != "THEWITCH-SPROUTS" &&
+        card.Id.Entry != "STS2ARIS-CONFIDENCE" &&
+        card.Id.Entry != "STS2HOSHINO-FIRST_SHOT" &&
+        card.Id.Entry != "THEHEROEXPANSION-FROM_THE_GRAVE" &&
+        card.Id.Entry != "DIVAMOD-SYMPHONIC_BREAK" &&
+        card.Id.Entry != "INTOTHESPIREVERSE-PURE_SUFFERING";
     
     public static bool HasAnySticker(CardModel card) =>
         Modifiers(card).Any(m => m is BaseSticker);
